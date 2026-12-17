@@ -34,6 +34,7 @@ export function clean(job) {
 const has = (hay, words) => words.filter((w) => hay.includes(w));
 const GERMAN = /(fluent|native|business[- ]level|excellent|very good|strong)[^.]{0,40}\bgerman\b|\bgerman\b[^.]{0,25}(required|is a must|fluent|c1|c2|b2)|deutschkenntnisse|fließend(e)? deutsch|verhandlungssicher/i;
 const DEV = /\b(developer|software engineer|frontend|backend|full[- ]?stack|devops engineer|data scientist|machine learning engineer)\b/i;
+const OFF = /\b(account executive|account manager|sales|business development|copywriter|designer|marketing|recruiter|intern|internship|stage|werkstudent|praktikum)\b/i;
 
 // Transparent rule score; the reasons are shown in the page.
 export function ruleScore(job, p) {
@@ -55,7 +56,12 @@ export function ruleScore(job, p) {
   const german = GERMAN.test(job.text) || /german|deutsch/i.test(job.title);
   if (german) { s -= 3; reasons.push('иска немски'); }
   if (DEV.test(job.title)) { s -= 5; reasons.push('развойна роля'); }
-  return { score: s, reasons, german };
+  if (OFF.test(job.title)) { s -= 5; reasons.push('друга професия'); }
+  const target = /(bulgaria|sofia|българия|софия)/i.test(where) || has(where, p.okPlaces).length > 0;
+  if (!job.remote && !target) { s -= 3; reasons.push('офис извън България/Швейцария'); }
+  // must look like the profession at all: a title match or at least two profile words in the text
+  const relevant = t.length > 0 || b.length >= 2;
+  return { score: relevant ? s : Math.min(s, 0), reasons, german };
 }
 
 export function dedupe(jobs) {
