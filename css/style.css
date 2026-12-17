@@ -1,0 +1,22 @@
+:root { --bg:#080D18; --bg2:#0D1526; --line:#1E2E4D; --text:#D8E2F2; --muted:#7D8DAA; --acc:#00E5A8; --red:#FF4757; --blue:#00BFFF; --warn:#FFB020; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+header { padding:14px; border-bottom:1px solid var(--line); background:var(--bg2); }
+h1 { margin:0; font-size:20px; letter-spacing:.1em; color:var(--acc); }
+.tag { margin:4px 0; font-size:12px; color:var(--muted); }
+main, footer { max-width:860px; margin:0 auto; padding:12px; }
+.card { background:var(--bg2); border:1px solid var(--line); border-radius:10px; padding:12px; margin-bottom:10px; }
+.filters { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; font-size:13px; color:var(--muted); }
+.filters input#search { flex:1 1 100%; background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:6px; padding:10px; font:inherit; }
+.job { display:grid; grid-template-columns:54px 1fr; gap:10px; }
+.score { width:54px; height:54px; border-radius:50%; display:flex; align-items:center; justify-content:center; font:700 18px ui-monospace,monospace; border:3px solid var(--line); }
+.score.hi { border-color:var(--acc); color:var(--acc); } .score.mid { border-color:var(--blue); color:var(--blue); } .score.lo { color:var(--muted); }
+.job h2 { margin:0 0 2px; font-size:16px; } .job h2 a { color:var(--text); text-decoration:none; }
+.meta { font-size:12px; color:var(--muted); }
+.badges { margin:6px 0; display:flex; flex-wrap:wrap; gap:4px; }
+.b { font-size:11px; padding:2px 7px; border-radius:10px; border:1px solid var(--line); color:var(--muted); }
+.b.new { border-color:var(--acc); color:var(--acc); } .b.warn { border-color:var(--warn); color:var(--warn); }
+.ai { font-size:13px; border-left:3px solid var(--acc); padding:4px 8px; margin:6px 0; background:var(--bg); }
+.ai .gap { color:var(--warn); display:block; }
+.why { font-size:11px; color:var(--muted); }
+a { color:var(--acc); } .muted { color:var(--muted); } .small { font-size:12px; }
