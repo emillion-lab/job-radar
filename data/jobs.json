@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T20:06:23.475Z",
- "count": 5,
+ "updated": "2026-12-17T20:08:42.731Z",
+ "count": 2,
  "jobs": [
   {
    "id": "remotive-2091045",
@@ -21,73 +21,15 @@
     "german": false
    },
    "ai": {
-    "fit": 65,
-    "why": "Опитът в ITSM и ServiceNow съответства, но ролята е по‑техническа подкрепа.",
-    "gaps": "Липсва дълбока техническа поддръжка и по‑високо ниво на отговорност.",
+    "fit": 60,
+    "why": "Опитът в ITIL и управление на услуги съвпада, но ролята изисква силни технически умения за поддръжка.",
+    "gaps": "Липса на практически опит с хардуерни/мрежови технологии и по‑ниско ниво на управление.",
     "model": "@cf/openai/gpt-oss-120b"
    },
    "firstSeen": "2026-12-17",
    "isNew": true,
-   "final": 64,
+   "final": 60,
    "snippet": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 Service Desk Technician with exceptional problem-solving skills. You will serve as the escalation point within the team, "
-  },
-  {
-   "id": "arbeitnow-software-project-manager-warehouse-management-zurich-176459",
-   "source": "Arbeitnow",
-   "title": "Software Project Manager (Warehouse Management)",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Zurich, Zürich, Switzerland",
-   "remote": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/software-project-manager-warehouse-management-zurich-176459",
-   "date": "2026-12-16",
-   "salary": "",
-   "rule": {
-    "score": 5,
-    "reasons": [
-     "заглавие: project manager",
-     "Швейцария"
-    ],
-    "german": false
-   },
-   "ai": {
-    "fit": 55,
-    "why": "Проектният опит е релевантен, но липсва софтуерно инженерно образование.",
-    "gaps": "Няма опит в софтуерно развитие и специфични познания за интралогистични системи.",
-    "model": "@cf/openai/gpt-oss-120b"
-   },
-   "firstSeen": "2026-12-17",
-   "isNew": true,
-   "final": 54,
-   "snippet": "Für unseren Kunden, ein international tätiges Schweizer Unternehmen im Bereich Intralogistik und Automation, suchen wir einen Software Project Manager, der die Softwareseite von Kundenprojekten vom Projektstart bis zur Endabnahme verantwortet. Ihre Aufgaben Leitung von Softwareprojekten für intralogistische Systeme mit Verantwortung für Termine, Kosten, Qualität und Ressourcen Zentrale Ansprechper"
-  },
-  {
-   "id": "arbeitnow-it-projektleiterin-test-und-service-management-zurich-127331",
-   "source": "Arbeitnow",
-   "title": "IT Projektleiter:in - Test- und Service Management",
-   "company": "Coopers Group AG",
-   "location": "Zürich",
-   "remote": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/it-projektleiterin-test-und-service-management-zurich-127331",
-   "date": "2026-12-17",
-   "salary": "",
-   "rule": {
-    "score": 4,
-    "reasons": [
-     "текст: itil, stakeholder",
-     "Швейцария"
-    ],
-    "german": false
-   },
-   "ai": {
-    "fit": 45,
-    "why": "ITIL и PRINCE2 са подходящи, но се изисква немски и тестови умения.",
-    "gaps": "Не владее немски и няма опит в тест мениджмънт.",
-    "model": "@cf/openai/gpt-oss-120b"
-   },
-   "firstSeen": "2026-12-17",
-   "isNew": true,
-   "final": 44,
-   "snippet": "................ Für unseren Kunden aus der Bankenbranche in Zürich , suchen wir eine:n erfahrene:n IT Projektleiter:in mit Schwerpunkt auf Test- und Service Management. Deine Aufgaben: Selbstständige und proaktive Leitung sowie Steuerung von IT-Projekten von der Initialisierung bis zur erfolgreichen Umsetzung Proaktives Stakeholdermanagement sowie Koordination der Zusammenarbeit zwischen IT, Busi"
   },
   {
    "id": "arbeitnow-software-delivery-lead-zurich-264062",
@@ -109,43 +51,14 @@
    },
    "ai": {
     "fit": 30,
-    "why": "Ръководната позиция изисква софтуерно инженерно познание, което липсва.",
-    "gaps": "Няма опит в софтуерно разработване и доставка.",
+    "why": "Търси се лидер на софтуерни разработки, а кандидатът няма софтуерен опит.",
+    "gaps": "Недостиг на софтуерно инженерно познание и опит в ръководството на софтуерни екипи; езикови ограничения за работа в Швейцария.",
     "model": "@cf/openai/gpt-oss-120b"
    },
    "firstSeen": "2026-12-17",
    "isNew": true,
    "final": 33,
    "snippet": "You want to help build Europe’s resilience? You want to protect people and critical infrastructure? You have built complex software systems - and now want to build and lead the team behind them? Join CDDS to lead the software team developing the infrastructure, connectivity, and operator systems behind our next-generation counter-drone platforms. CDDS specializes in developing low-collateral kinet"
-  },
-  {
-   "id": "arbeitnow-senior-agile-test-engineer-bern-174732",
-   "source": "Arbeitnow",
-   "title": "Senior Agile Test Engineer",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Bern, Berne, Switzerland",
-   "remote": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-174732",
-   "date": "2026-12-16",
-   "salary": "",
-   "rule": {
-    "score": 4,
-    "reasons": [
-     "текст: itsm, stakeholder",
-     "Швейцария"
-    ],
-    "german": false
-   },
-   "ai": {
-    "fit": 20,
-    "why": "Необходим е опит в софтуерно тестване и владеене на немски.",
-    "gaps": "Липсва опит в тестинг и владеене на немски.",
-    "model": "@cf/openai/gpt-oss-120b"
-   },
-   "firstSeen": "2026-12-17",
-   "isNew": true,
-   "final": 26,
-   "snippet": "Wir suchen einen Senior Agile Test Engineer für eine IT-Beratung in Bern. Die Position richtet sich an erfahrene Fachkräfte im Softwaretesting, die gerne in agilen Entwicklungsteams arbeiten und zur zuverlässigen Qualität von Software beitragen möchten. Deine Aufgaben Du arbeitest mit dem Entwicklungsteam zusammen, um die Softwarequalität zu beurteilen und Verbesserungspotenziale zu erkennen. Du b"
   }
  ]
 }
