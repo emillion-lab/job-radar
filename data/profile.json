@@ -1,0 +1,12 @@
+{
+  "note": "Edit this file to change what the radar looks for. No name or contact data here: the repo is public.",
+  "profile": "20+ years in enterprise IT service management at HP Inc., CSC/DXC Technology and IBM. Certifications: ITIL, PRINCE2. Tools: ServiceNow (process and service side, not a developer), Jira. Based in Sofia, Bulgaria. Wants: remote roles for Western European employers while living in Sofia; office roles in Sofia; or roles in Switzerland. Does not speak German or Norwegian. Wants a high-value role that moves the career forward; a perfect fit is not required. Not looking for software developer roles.",
+  "searchTerms": ["ServiceNow", "ITIL", "service delivery manager", "IT service manager", "incident manager", "change manager", "problem manager", "service owner", "ITSM", "PRINCE2"],
+  "titleWords": ["service delivery", "service manager", "it service", "itsm", "servicenow", "incident", "problem manager", "change manager", "release manager", "service owner", "itil", "operations manager", "project manager", "program manager", "programme manager", "delivery manager", "process owner", "service desk", "major incident", "it manager", "pmo"],
+  "bodyWords": ["itil", "servicenow", "prince2", "jira", " sla ", " slas ", "itsm", "vendor management", "stakeholder", "service level", "cmdb", "change management", "incident management"],
+  "goodPlaces": ["bulgaria", "sofia", "europe", "emea", "worldwide", "anywhere", "global", "cet", "cest"],
+  "okPlaces": ["switzerland", "zurich", "zürich", "geneva", "basel", "bern", "lausanne"],
+  "badPlaces": ["us only", "usa only", "united states only", "must be located in the us", "canada only", "us-based", "north america only"],
+  "aiModel": "@cf/openai/gpt-oss-120b",
+  "aiTopN": 16
+}
