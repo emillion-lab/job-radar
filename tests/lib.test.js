@@ -45,3 +45,7 @@ test('off-profession, onsite abroad and irrelevant remote jobs drop out', () => 
   assert.ok(ruleScore(job({ title: 'Operations Manager', location: 'Berlin', remote: false, text: 'Jira' }), p).score < ruleScore(job({ title: 'Operations Manager', text: 'Jira' }), p).score);
   assert.ok(ruleScore(job({ location: 'Zurich, Switzerland', remote: false }), p).score >= 8);
 });
+
+test('a posting written in German is flagged', () => {
+  assert.ok(ruleScore(job({ location: 'Zürich', remote: false, text: 'Für unseren Kunden suchen wir eine Projektleiterin. Deine Aufgaben: Leitung und Steuerung der Projekte mit den Teams und die Koordination mit der IT, und das mit ITIL.' }), p).german);
+});
