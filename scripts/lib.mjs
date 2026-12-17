@@ -53,7 +53,9 @@ export function ruleScore(job, p) {
   else if (job.remote && (!where || where === 'remote')) { s += 1; reasons.push('remote, регионът не е посочен'); }
   else if (has(where, p.okPlaces).length) { s += 2; reasons.push('Швейцария'); }
   if ((/\b(usa|united states|us|canada|north america|americas|latam|brazil|india|philippines)\b/.test(where) && !wide) || has(body.slice(0, 1500), p.badPlaces).length) { s -= 5; reasons.push('друг регион'); }
-  const german = GERMAN.test(job.text) || /german|deutsch/i.test(job.title);
+  // a posting written in German almost always needs German
+  const deWords = (job.text.slice(0, 1200).match(/\b(und|wir|für|mit|der|die|das|sind|unsere[nr]?|deine|ihre)\b/gi) || []).length;
+  const german = GERMAN.test(job.text) || /german|deutsch/i.test(job.title) || deWords >= 8;
   if (german) { s -= 3; reasons.push('иска немски'); }
   if (DEV.test(job.title)) { s -= 5; reasons.push('развойна роля'); }
   if (OFF.test(job.title)) { s -= 5; reasons.push('друга професия'); }
