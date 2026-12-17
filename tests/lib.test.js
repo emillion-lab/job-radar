@@ -38,3 +38,10 @@ test('dedupe and final score', () => {
   assert.equal(dedupe([job({}), job({ id: 'y' }), job({ url: '' })]).length, 1);
   assert.ok(finalScore({ rule: { score: 8 }, ai: { fit: 90 } }) > finalScore({ rule: { score: 8 }, ai: { fit: 20 } }));
 });
+
+test('off-profession, onsite abroad and irrelevant remote jobs drop out', () => {
+  assert.ok(ruleScore(job({ title: 'Freelance Copywriter', text: 'write texts' }), p).score <= 0);
+  assert.ok(ruleScore(job({ title: 'Account Executive EMEA', text: 'ServiceNow, stakeholder' }), p).score < 3);
+  assert.ok(ruleScore(job({ title: 'Operations Manager', location: 'Berlin', remote: false, text: 'Jira' }), p).score < ruleScore(job({ title: 'Operations Manager', text: 'Jira' }), p).score);
+  assert.ok(ruleScore(job({ location: 'Zurich, Switzerland', remote: false }), p).score >= 8);
+});
