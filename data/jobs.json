@@ -1,1 +1,1011 @@
-{"updated":null,"count":0,"jobs":[]}
+{
+ "updated": "2026-12-17T20:04:07.487Z",
+ "count": 42,
+ "jobs": [
+  {
+   "id": "arbeitnow-senior-operations-manager-complaints-116679",
+   "source": "Arbeitnow",
+   "title": "Senior Operations Manager, Complaints",
+   "company": "Monzo",
+   "location": "",
+   "remote": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-operations-manager-complaints-116679",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 4,
+    "reasons": [
+     "заглавие: operations manager",
+     "текст: stakeholder"
+    ],
+    "german": false
+   },
+   "ai": {
+    "fit": 70,
+    "why": "Ролята е за управление на оплаквания в банков контекст – близко до ITSM, но изисква финансов опит.",
+    "gaps": "Липсва опит във финансовия сектор и управление на клиентски оплаквания.",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 61,
+   "snippet": "<div class=\"content-intro\"><p><strong><em>🚀 We’re on a mission to make money work for everyone.</em></strong></p> <p>We’re waving goodbye to the complicated and confusing ways of traditional banking.</p> <p>After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp;<a href=\"https://monzo.com/current-account/personal\">personal</a> and <a "
+  },
+  {
+   "id": "remotive-2091045",
+   "source": "Remotive",
+   "title": "Tier III Service Desk Engineer",
+   "company": "Unio Digital",
+   "location": "Worldwide",
+   "remote": true,
+   "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+   "date": "2026-12-07",
+   "salary": "",
+   "rule": {
+    "score": 6,
+    "reasons": [
+     "заглавие: service desk",
+     "remote в Европа/света"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 48,
+   "snippet": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 Service Desk Technician with exceptional problem-solving skills. You will serve as the escalation point within the team, "
+  },
+  {
+   "id": "arbeitnow-operations-manager-berlin-6376",
+   "source": "Arbeitnow",
+   "title": "Operations Manager",
+   "company": "Getyourguide",
+   "location": "Berlin",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/operations-manager-berlin-6376",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 5,
+    "reasons": [
+     "заглавие: operations manager",
+     "текст: jira, stakeholder"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 40,
+   "snippet": "Change the way the world travels Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H"
+  },
+  {
+   "id": "arbeitnow-software-project-manager-warehouse-management-zurich-176459",
+   "source": "Arbeitnow",
+   "title": "Software Project Manager (Warehouse Management)",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Zurich, Zürich, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/software-project-manager-warehouse-management-zurich-176459",
+   "date": "2026-12-16",
+   "salary": "",
+   "rule": {
+    "score": 5,
+    "reasons": [
+     "заглавие: project manager",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 40,
+   "snippet": "Für unseren Kunden, ein international tätiges Schweizer Unternehmen im Bereich Intralogistik und Automation, suchen wir einen Software Project Manager, der die Softwareseite von Kundenprojekten vom Projektstart bis zur Endabnahme verantwortet. Ihre Aufgaben Leitung von Softwareprojekten für intralogistische Systeme mit Verantwortung für Termine, Kosten, Qualität und Ressourcen Zentrale Ansprechper"
+  },
+  {
+   "id": "arbeitnow-programme-manager-uk-government-manchester-321021",
+   "source": "Arbeitnow",
+   "title": "Programme Manager - UK Government",
+   "company": "Quantexa",
+   "location": "Manchester",
+   "remote": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/quantexa/programme-manager-uk-government-manchester-321021",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 4,
+    "reasons": [
+     "заглавие: programme manager",
+     "текст: stakeholder"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 32,
+   "snippet": "What we’re all about. It isn’t often you get to be part of a tech company that, since 2016, has been innovating the data analytics market in ways no-one else can. Our technology started out in FinTech, helping tackle serious criminal activity. Now, its potential is virtually limitless. Working at Quantexa isn't just intellectually stimulating. We’re a real team. Collaborating and constantly engine"
+  },
+  {
+   "id": "arbeitnow-it-projektleiterin-test-und-service-management-zurich-127331",
+   "source": "Arbeitnow",
+   "title": "IT Projektleiter:in - Test- und Service Management",
+   "company": "Coopers Group AG",
+   "location": "Zürich",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/it-projektleiterin-test-und-service-management-zurich-127331",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 4,
+    "reasons": [
+     "текст: itil, stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 32,
+   "snippet": "................ Für unseren Kunden aus der Bankenbranche in Zürich , suchen wir eine:n erfahrene:n IT Projektleiter:in mit Schwerpunkt auf Test- und Service Management. Deine Aufgaben: Selbstständige und proaktive Leitung sowie Steuerung von IT-Projekten von der Initialisierung bis zur erfolgreichen Umsetzung Proaktives Stakeholdermanagement sowie Koordination der Zusammenarbeit zwischen IT, Busi"
+  },
+  {
+   "id": "arbeitnow-account-executive-spanish-and-italian-speaker-geneva-345111",
+   "source": "Arbeitnow",
+   "title": "Account Executive (Spanish and Italian speaker)",
+   "company": "Sonarsource",
+   "location": "Geneva",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/account-executive-spanish-and-italian-speaker-geneva-345111",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 4,
+    "reasons": [
+     "текст: servicenow, stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 32,
+   "snippet": "Who is Sonar? Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce. Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance for all code. Trusted by more than 7 million developers and 75% of the Fortune 100, including teams at Nvidia, ServiceNow, Booking.com , Go"
+  },
+  {
+   "id": "arbeitnow-account-executive-emea-east-geneva-112842",
+   "source": "Arbeitnow",
+   "title": "Account Executive - EMEA East",
+   "company": "Sonarsource",
+   "location": "Geneva",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/account-executive-emea-east-geneva-112842",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 4,
+    "reasons": [
+     "текст: servicenow, stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 32,
+   "snippet": "Who is Sonar? Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce. Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance for all code. Trusted by more than 7 million developers and 75% of the Fortune 100, including teams at Nvidia, ServiceNow, Booking.com , Go"
+  },
+  {
+   "id": "arbeitnow-system-engineer-telecommunications-mobility-6-to-12-months-contract-amsterdam-385683",
+   "source": "Arbeitnow",
+   "title": "System Engineer - Telecommunications & Mobility - 6 to 12 Months Contract",
+   "company": "Belmont Lavan Ltd",
+   "location": "Amsterdam, Netherlands",
+   "remote": false,
+   "url": "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/system-engineer-telecommunications-mobility-6-to-12-months-contract-amsterdam-385683",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 4,
+    "reasons": [
+     "текст: itil, servicenow, jira, itsm"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 32,
+   "snippet": "We need a hands-on System Engineer to run and support its telecoms estate: mobile devices, fixed-line telephony, network components and the IT processes around them. You will handle day-to-day operations and support, carry out installations, coordinate with carriers and suppliers, and support projects that change or upgrade the estate. Because the client supplies essential services, the role calls"
+  },
+  {
+   "id": "remotive-1749306",
+   "source": "Remotive",
+   "title": "Freelance Copywriter",
+   "company": "Coalition Technologies",
+   "location": "Worldwide",
+   "remote": true,
+   "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+   "date": "2026-12-02",
+   "salary": "$20k -$35k",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "remote в Европа/света"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a freelance, project-based writing role. The ideal candidate has excellent English writing skills, strong research ability, and experience writing content that follows detailed, client-specific guidelines. Projects commonly include category page"
+  },
+  {
+   "id": "arbeitnow-large-enterprise-account-executive-berlin-chemnitz-sachsen-dresden-sachsen-koln-nordrhein-westfalen-munchen-bayern-278209",
+   "source": "Arbeitnow",
+   "title": "Large Enterprise Account Executive",
+   "company": "Staffbase",
+   "location": "Berlin; Chemnitz, Sachsen; Dresden, Sachsen; Köln, Nordrhein-Westfalen; München, Bayern",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/staffbase/large-enterprise-account-executive-berlin-chemnitz-sachsen-dresden-sachsen-koln-nordrhein-westfalen-munchen-bayern-278209",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: servicenow, itsm, stakeholder"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "<div class=\"content-intro\"><h3><strong>About Staffbase</strong></h3> <p>We inspire people to achieve great things together. Our mission is to help organizations unlock the power of inspirational communication with the first <strong>AI-native Employee Experience Platform</strong>. Our<strong> industry-leading and award-winning agentic AI communications channels</strong> - intranet, employee app and"
+  },
+  {
+   "id": "arbeitnow-stage-chef-de-projet-pmo-f-h-fevrier-2027-la-meilleraie-tillay-413561",
+   "source": "Arbeitnow",
+   "title": "STAGE - Chef de projet PMO F/H - Février 2027",
+   "company": "FLEURY MICHON",
+   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
+   "remote": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-chef-de-projet-pmo-f-h-fevrier-2027-la-meilleraie-tillay-413561",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "заглавие: pmo"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "🚀 Et si votre stage vous permettait de participer concrètement à la transformation d’une entreprise ? Rattaché à Virginie, vous intégrerez l’équipe PMO et participerez activement au pilotage des projets de développement produits ainsi qu'au pilotage des process. Un stage au cœur des équipes, qui vous permettra de travailler avec différents métiers et de développer vos compétences en gestion de pr"
+  },
+  {
+   "id": "arbeitnow-renewals-account-manager-zurich-25828",
+   "source": "Arbeitnow",
+   "title": "Renewals Account Manager",
+   "company": "Benchling",
+   "location": "Zurich, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/benchling/renewals-account-manager-zurich-25828",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "We are rebuilding biotech for the AI era. When a breakthrough is delayed, the world waits. Getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps. AI has the potential to change this, compressing decades of R&D work into years. But that only happens when clean, structured scientific data and AI are built into how science g"
+  },
+  {
+   "id": "arbeitnow-staff-product-designer-b2c-zurich-469808",
+   "source": "Arbeitnow",
+   "title": "Staff Product Designer (B2C)",
+   "company": "Getyourguide",
+   "location": "Zurich",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/getyourguide/staff-product-designer-b2c-zurich-469808",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Change the way the world travels Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H"
+  },
+  {
+   "id": "arbeitnow-senior-it-delivery-lead-bsi-crm-genesys-cloud-cx-zurich-163593",
+   "source": "Arbeitnow",
+   "title": "Senior IT Delivery Lead – BSI CRM & Genesys Cloud CX",
+   "company": "Callista Group AG",
+   "location": "Zürich, Zürich, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-it-delivery-lead-bsi-crm-genesys-cloud-cx-zurich-163593",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Als Senior IT Delivery Lead verantwortest du die technische Delivery an der Schnittstelle zwischen Business, IT, Architektur und Betrieb – in einem agilen Bankenumfeld. Du übernimmst technische Verantwortung für komplexe IT-Vorhaben und steuerst deren Umsetzung gemeinsam mit interdisziplinären Teams. Hauptaufgaben: Du übernimmst die temporäre technische Führungsverantwortung für komplexe Programme"
+  },
+  {
+   "id": "arbeitnow-senior-bi-solution-architect-bern-129560",
+   "source": "Arbeitnow",
+   "title": "Senior BI Solution Architect",
+   "company": "Coopers Group AG",
+   "location": "Bern",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-bi-solution-architect-bern-129560",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "................ Für unseren Kunden in Bern , eine Organisation im öffentlichen Sektor, suchen wir eine erfahrene und engagierte Persönlichkeit als Senior BI Solution Architect . In dieser spannenden Position bist du für die Konzeption, Weiterentwicklung und Umsetzung komplexer Business-Intelligence- und Datenarchitekturen verantwortlich. Du arbeitest an vielseitigen Projekten im Bundesumfeld und "
+  },
+  {
+   "id": "arbeitnow-remote-account-executive-french-speaking-switzerland-romandie-399732",
+   "source": "Arbeitnow",
+   "title": "Account Executive - French-speaking Switzerland (Romandie)",
+   "company": "Exeon Analytics",
+   "location": "remote or office, Zürich, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/exeon-analytics/remote-account-executive-french-speaking-switzerland-romandie-399732",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "80-100% | as soon as possible | Switzerland (Romandie) About Exeon Exeon Analytics is a Swiss security analytics software vendor delivering holistic visibility, reliable detection, and actionable response across networks, identities, and applications. By combining AI-driven behavior analytics with expert-built detection logic, our solution uncovers hidden threats, reduces blind spots, and enables "
+  },
+  {
+   "id": "arbeitnow-senior-staff-product-manager-ai-agents-geneva-23004",
+   "source": "Arbeitnow",
+   "title": "Senior Staff Product Manager - AI Agents",
+   "company": "Sonarsource",
+   "location": "Geneva",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-staff-product-manager-ai-agents-geneva-23004",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: servicenow",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Who is Sonar? Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce. Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance for all code. Trusted by more than 7 million developers and 75% of the Fortune 100, including teams at Nvidia, ServiceNow, Booking.com , Go"
+  },
+  {
+   "id": "arbeitnow-senior-reinforcement-learning-engineer-zurich-switzerland-344351",
+   "source": "Arbeitnow",
+   "title": "Senior Reinforcement Learning Engineer",
+   "company": "Anybotics",
+   "location": "Zurich, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/anybotics/senior-reinforcement-learning-engineer-zurich-switzerland-344351",
+   "date": "2026-12-16",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "ANYbotics is a fast-growing tech company dedicated to shaping the future of mobile robotics across multiple industries. Join our highly talented and motivated team of more than 200 people and work on cutting-edge robot technology. The Opportunity We are looking for a Senior Reinforcement Learning Engineer to join our Motion Intelligence team. You should bring deep expertise in reinforcement learni"
+  },
+  {
+   "id": "arbeitnow-senior-it-cybersecurity-auditor-basel-134505",
+   "source": "Arbeitnow",
+   "title": "Senior IT & Cybersecurity Auditor",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-it-cybersecurity-auditor-basel-134505",
+   "date": "2026-12-16",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "We are currently looking for an experienced Senior IT & Cybersecurity Auditor to join an international financial services environment and contribute to strengthening its technology, cybersecurity and risk management landscape. In this role, you will combine your technical expertise with a strong understanding of governance, risk and controls. You will take ownership of complex audit engagements, c"
+  },
+  {
+   "id": "arbeitnow-applikationsentwickler-sap-btp-80-zurich-342602",
+   "source": "Arbeitnow",
+   "title": "Applikationsentwickler SAP BTP (80%)",
+   "company": "Callista Group AG",
+   "location": "Zürich, Zürich, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-sap-btp-80-zurich-342602",
+   "date": "2026-12-16",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Du möchtest moderne SAP Cloudlösungen weiterentwickeln und deren Betrieb sicherstellen? In dieser Rolle übernimmst du Verantwortung für Entwicklung, Betrieb und Optimierung von SAP Cloudlösungen auf der SAP BTP. Als Teil des agilen DevOps-Teams Wall-E innerhalb der SAP Technologie Gruppe und der ART Finanz und HR bringst du deine Ideen aktiv ein und gestaltest die Weiterentwicklung der SAP Cloudla"
+  },
+  {
+   "id": "arbeitnow-senior-technical-program-manager-i-431353",
+   "source": "Arbeitnow",
+   "title": "Senior Technical Program Manager I",
+   "company": "Axon",
+   "location": "",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/axon/senior-technical-program-manager-i-431353",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "заглавие: program manager",
+     "текст: prince2, stakeholder, change management",
+     "иска немски"
+    ],
+    "german": true
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "<div class=\"content-intro\"><h4><strong>Join Axon and be a Force for Good.</strong></h4> <p>At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communit"
+  },
+  {
+   "id": "arbeitnow-senior-people-operations-manager-1-year-maternity-cover-germany-209460",
+   "source": "Arbeitnow",
+   "title": "Senior People Operations Manager (1 Year Maternity Cover)",
+   "company": "Parity",
+   "location": "Germany",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/parity/senior-people-operations-manager-1-year-maternity-cover-germany-209460",
+   "date": "2026-12-16",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "заглавие: operations manager"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "About Us Parity is one of the world’s most experienced companies building the core infrastructure behind blockchain - the system that allows information and value to be shared securely without needing an intermediary. We’re laying the foundation for a better web which respects the freedom and data of individuals, and empowers developers to build better, more trustworthy online services. Our remote"
+  },
+  {
+   "id": "arbeitnow-senior-design-systems-manager-zurich-125782",
+   "source": "Arbeitnow",
+   "title": "Senior Design Systems Manager",
+   "company": "Getyourguide",
+   "location": "Zurich",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/getyourguide/senior-design-systems-manager-zurich-125782",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Change the way the world travels Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H"
+  },
+  {
+   "id": "arbeitnow-engineering-manager-partner-tech-zurich-328144",
+   "source": "Arbeitnow",
+   "title": "Engineering Manager, Partner Tech",
+   "company": "Getyourguide",
+   "location": "Zurich",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/getyourguide/engineering-manager-partner-tech-zurich-328144",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Change the way the world travels Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H"
+  },
+  {
+   "id": "arbeitnow-junior-pension-fund-accountant-geneve-216681",
+   "source": "Arbeitnow",
+   "title": "Junior Pension Fund Accountant",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Genève, Genève, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/junior-pension-fund-accountant-geneve-216681",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "We are currently looking for a French speaking Junior Pension Fund Accountant to support a leading Swiss financial services organisation in the pension fund sector. Project duration: 1 January 2027 – 30 June 2027 Location: Geneva or Lausanne, Switzerland Workload: 100% Experience level: Junior (up to 3 years) In this role, you will be responsible for managing pension fund accounting activities and"
+  },
+  {
+   "id": "arbeitnow-ai-systems-automation-engineer-switzerland-454101",
+   "source": "Arbeitnow",
+   "title": "AI Systems & Automation Engineer",
+   "company": "Jobgether",
+   "location": "Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-systems-automation-engineer-switzerland-454101",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Systems & Automation Engineer based in Switzerland. Join a mission-driven organization that is investing in AI-powered technology to improve operational efficiency and organizational capacity. In this role, you will design and implement intelligent agents, automated"
+  },
+  {
+   "id": "arbeitnow-enterprise-account-executive-alps-zurich-433142",
+   "source": "Arbeitnow",
+   "title": "Enterprise Account Executive Alps",
+   "company": "Pigment",
+   "location": "Zurich",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/pigment/enterprise-account-executive-alps-zurich-433142",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time. Founded in 2019, Pigment is one of the fas"
+  },
+  {
+   "id": "arbeitnow-internal-control-manager-zurich-24433",
+   "source": "Arbeitnow",
+   "title": "Internal Control Manager",
+   "company": "Coopers Group AG",
+   "location": "Zürich",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/internal-control-manager-zurich-24433",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "................ For our client in Zurich , we are looking for an experienced, motivated and open-minded Internal Control Manager. In this role, you will be responsible for strengthening and continuously improving the Internal Control over Financial Reporting (ICOFR) framework, with a particular focus on Record-to-Report (R2R) processes. You will drive the standardization, simplification and effec"
+  },
+  {
+   "id": "arbeitnow-group-account-director-all-genders-80-100-zurich-78553",
+   "source": "Arbeitnow",
+   "title": "(Group) Account Director (all genders), 80-100%",
+   "company": "Scholz Friends",
+   "location": "Zürich",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/scholz-friends/group-account-director-all-genders-80-100-zurich-78553",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: itsm",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Hey, Meister*in der Beziehungen! Bereit dein Organisationstalent in Szene zu setzen? Nimmst du das Ruder in die Hand, um 360° Kampagnen, Kund*innen, Kreation und Strategie sicher auf den großen Weltmeeren der Kommunikation zu steuern? Dann lies weiter – wir haben Großes vor! Was du bei uns machst: Mit Freude an Planung, Projektsteuerung und Markenführung führst deine Kund*innen, ohne dass sie es m"
+  },
+  {
+   "id": "arbeitnow-flight-data-monitoring-manager-stans-26691",
+   "source": "Arbeitnow",
+   "title": "Flight Data Monitoring Manager",
+   "company": "OnTarget Communications",
+   "location": "Stans, Nidwalden, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/flight-data-monitoring-manager-stans-26691",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Model: Onsite Scope: Full Time Location: Switzerland (Fully Onsite) Description: As the Flight Data Monitoring (FDM/FOQA) Manager, you will be responsible for the oversight, development, and continuous improvement of the organization's Flight Data Monitoring program. Working closely with Flight Operations, Safety, Training, Engineering, and Regulatory stakeholders, you will ensure compliance with "
+  },
+  {
+   "id": "arbeitnow-business-analyst-public-sector-bern-187091",
+   "source": "Arbeitnow",
+   "title": "Business Analyst (Public Sector)",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Bern, Berne, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-public-sector-bern-187091",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Für einen Kunden suchen wir einen erfahrenen Business Analysten / Requirements Engineer, der zwischen Fachbereich und IT vermittelt und Digitalisierungsprojekte vom Prozess bis zur Schnittstelle begleitet. Du analysierst Abläufe, nimmst Anforderungen auf und sorgst dafür, dass die Entwicklung genau das baut, was der Fachbereich braucht. Deine Aufgaben Geschäftsprozesse analysieren, Schwachstellen "
+  },
+  {
+   "id": "arbeitnow-microsoft-cloud-infrastructure-architect-zurich-106718",
+   "source": "Arbeitnow",
+   "title": "Microsoft Cloud & Infrastructure Architect",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Zurich, Zürich, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-106718",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "текст: itsm",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "Du verbindest fundiertes Infrastrukturwissen mit Erfahrung im Microsoft-Umfeld und entwickelst passende ICT-Architekturen für unterschiedliche Kunden. Für eine IT-Dienstleisterin in der Deutschschweiz suchen wir eine Persönlichkeit, die technische Anforderungen versteht, durchdachte Lösungen erarbeitet und deren Umsetzung begleitet. Deine Aufgaben Du entwickelst Cloud- und Hybrid-Architekturen unt"
+  },
+  {
+   "id": "remoteok-1139051",
+   "source": "RemoteOK",
+   "title": "Enterprise Account Executive - Israel",
+   "company": "ClickHouse",
+   "location": "EMEA",
+   "remote": true,
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-israel-clickhouse-1139051",
+   "date": "2026-12-16",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "remote в Европа/света"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company . Weâre looking for a seasoned Account Executive to help expand our customer base and shape the future of ClickHouse adoption in the region. Our ideal candidate brings both business acumen and technical depth , capable of guiding customers with specialized expertise to help them"
+  },
+  {
+   "id": "remoteok-1138895",
+   "source": "RemoteOK",
+   "title": "Senior Partner Manager - Alliances (DACH)",
+   "company": "Datadog",
+   "location": "Europe",
+   "remote": true,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895",
+   "date": "2026-12-12",
+   "salary": "",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "remote в Европа/света"
+    ],
+    "german": false
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 24,
+   "snippet": "As a Senior Cloud Alliance Manager, you will lead and expand our Regional Strategic Partnership with key Cloud Providers. In this role, you will be responsible for driving joint go-to-market initiatives, deepening technical integrations, executing agreements, and maximizing revenue opportunities through programs and sales motions. This position requires a highly strategic and execution-focused lea"
+  },
+  {
+   "id": "arbeitnow-project-manager-solutions-architect-munich-75090",
+   "source": "Arbeitnow",
+   "title": "Project Manager / Solutions Architect (m/w/d)",
+   "company": "A2Mac1",
+   "location": "Munich, Germany",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/a2mac1/project-manager-solutions-architect-munich-75090",
+   "date": "2026-12-17",
+   "salary": "",
+   "rule": {
+    "score": 4,
+    "reasons": [
+     "заглавие: project manager",
+     "текст: jira"
+    ],
+    "german": false
+   },
+   "ai": {
+    "fit": 10,
+    "why": "Търси се проектен мениджър с технически познания в автомобилната индустрия и немски език.",
+    "gaps": "Няма владеене на немски и опит в автомобилния сектор.",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 19,
+   "snippet": "Tset Software, part of the A2MAC1 Group, is transforming the way the manufacturing industry approaches cost management and sustainability. By combining Tset’s software expertise with A2MAC1’s global automotive benchmarking capabilities, we help our customers make smarter, more sustainable, and more cost-effective decisions. We operate in an international environment and continue to grow across Eur"
+  },
+  {
+   "id": "arbeitnow-senior-agile-test-engineer-bern-174732",
+   "source": "Arbeitnow",
+   "title": "Senior Agile Test Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Bern, Berne, Switzerland",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-174732",
+   "date": "2026-12-16",
+   "salary": "",
+   "rule": {
+    "score": 4,
+    "reasons": [
+     "текст: itsm, stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "ai": {
+    "fit": 5,
+    "why": "Този пост е за софтуерно тестване, а кандидатът е ITSM специалист.",
+    "gaps": "Липсва опит в софтуерно тестване, изисква се немски език.",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 16,
+   "snippet": "Wir suchen einen Senior Agile Test Engineer für eine IT-Beratung in Bern. Die Position richtet sich an erfahrene Fachkräfte im Softwaretesting, die gerne in agilen Entwicklungsteams arbeiten und zur zuverlässigen Qualität von Software beitragen möchten. Deine Aufgaben Du arbeitest mit dem Entwicklungsteam zusammen, um die Softwarequalität zu beurteilen und Verbesserungspotenziale zu erkennen. Du b"
+  },
+  {
+   "id": "arbeitnow-software-delivery-lead-zurich-264062",
+   "source": "Arbeitnow",
+   "title": "Software Delivery Lead",
+   "company": "CDDS AG",
+   "location": "Zürich",
+   "remote": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/software-delivery-lead-zurich-264062",
+   "date": "2026-12-15",
+   "salary": "",
+   "rule": {
+    "score": 4,
+    "reasons": [
+     "текст: jira, stakeholder",
+     "Швейцария"
+    ],
+    "german": false
+   },
+   "ai": {
+    "fit": 5,
+    "why": "Търси се лидер на софтуерен екип за разработки, което не съвпада с ITSM опита.",
+    "gaps": "Необходим е опит в софтуерно развитие и вероятен немски език.",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 16,
+   "snippet": "You want to help build Europe’s resilience? You want to protect people and critical infrastructure? You have built complex software systems - and now want to build and lead the team behind them? Join CDDS to lead the software team developing the infrastructure, connectivity, and operator systems behind our next-generation counter-drone platforms. CDDS specializes in developing low-collateral kinet"
+  },
+  {
+   "id": "remotive-1680495",
+   "source": "Remotive",
+   "title": "Remote Office Assistant",
+   "company": "Coalition Technologies",
+   "location": "Worldwide",
+   "remote": true,
+   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+   "date": "2026-12-11",
+   "salary": "$35,3k- $52k",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "remote в Европа/света"
+    ],
+    "german": false
+   },
+   "ai": {
+    "fit": 10,
+    "why": "Административната позиция е далеч под нивото на опита на кандидата.",
+    "gaps": "Ниско ниво на отговорност и липса на стратегическа роля.",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 16,
+   "snippet": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong communication skills, discretion, attention to detail, and a willingness to learn and grow within a fast-paced remote work environment. As an Offi"
+  },
+  {
+   "id": "remoteok-1138953",
+   "source": "RemoteOK",
+   "title": "Account Executive, Commercial, KSA",
+   "company": "Zoom",
+   "location": "EMEA",
+   "remote": true,
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-ksa-zoom-1138953",
+   "date": "2026-12-14",
+   "salary": "",
+   "rule": {
+    "score": 4,
+    "reasons": [
+     "текст: stakeholder",
+     "remote в Европа/света"
+    ],
+    "german": false
+   },
+   "ai": {
+    "fit": 0,
+    "why": "Това е продажбена позиция, а кандидатът не търси роли в продажбите.",
+    "gaps": "Липсва продажбен опит и интерес към такава роля.",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 12,
+   "snippet": "What you can expect Zoom is looking for a strategic Account Executive to drive digital transformation within our Commercial sector. In this role, you will act as the business leader of your territory or accounts. Moving beyond simple transactional sales to orchestrate complex, multi-product solution selling. You will balance net-new customer acquisition with strategic expansion of our install base"
+  },
+  {
+   "id": "remotive-2086540",
+   "source": "Remotive",
+   "title": "Inside Sales Contractor",
+   "company": "Credit Wellness, LLC",
+   "location": "Worldwide",
+   "remote": true,
+   "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+   "date": "2026-12-08",
+   "salary": "OTE $25k - $35k",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "remote в Европа/света"
+    ],
+    "german": false
+   },
+   "ai": {
+    "fit": 0,
+    "why": "Това е продажбен договор, не съответства на желаната кариера.",
+    "gaps": "Липсва продажбен опит и интерес.",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 9,
+   "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive training and continuous sales coaching to help you meet your financial goals. During our training period we offer a guaranteed training stipend wh"
+  },
+  {
+   "id": "remotive-1185979",
+   "source": "Remotive",
+   "title": "Freelance Writer",
+   "company": "IAPWE",
+   "location": "Worldwide",
+   "remote": true,
+   "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+   "date": "2026-12-04",
+   "salary": "$50-$75 /hour",
+   "rule": {
+    "score": 3,
+    "reasons": [
+     "remote в Европа/света"
+    ],
+    "german": false
+   },
+   "ai": {
+    "fit": 0,
+    "why": "Търси се писател, а кандидатът е ITSM професионалист.",
+    "gaps": "Липсва писателски опит и интерес.",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "firstSeen": "2026-12-17",
+   "isNew": true,
+   "final": 9,
+   "snippet": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 per hour). Some topics you may be asked to write about include the following (you can always turn down a topic if you do not feel comfortable writing about it, however if you have experience or expertise "
+  }
+ ]
+}

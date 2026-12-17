@@ -1,0 +1,9 @@
+== job-radar 2026-12-17T20:03:14.602Z ==
+remotive: 72 jobs
+arbeitnow: 900 jobs
+jobicy: 11 jobs
+remoteok: 100 jobs
+himalayas: 20 jobs
+after rules: 42 of 1103 look relevant
+AI notes: 8
+saved 42 jobs (42 new today)
